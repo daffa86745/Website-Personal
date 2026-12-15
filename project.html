@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBLearn - Belajar Database</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>DB<span>Learn.</span></h2>
+        <div class="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#materi">Materi</a>
+            <a href="#struktur">Struktur</a>
+            <a href="#sql">SQL</a>
+            <a href="#kuis">Kuis</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <p class="subtitle">BELAJAR TEKNOLOGI</p>
+        <h1>Kenali Database<br>Dengan Cara <span>Mudah.</span></h1>
+        <p>
+            Pelajari bagaimana data disimpan, diatur,
+            dan digunakan dalam sebuah sistem komputer.
+            Cocok untuk pemula yang baru belajar.
+        </p>
+        <a href="#materi" class="btn">Mulai Belajar →</a>
+    </div>
+
+    <div class="hero-card">
+        <div class="database-icon">🗄️</div>
+        <h3>My Database</h3>
+        <div class="data-item">📁 Data Siswa</div>
+        <div class="data-item">📁 Data Guru</div>
+        <div class="data-item">📁 Data Nilai</div>
+        <p class="status">● Database Connected</p>
+    </div>
+</section>
+
+<section class="materi" id="materi">
+    <div class="heading">
+        <p class="subtitle">DASAR DATABASE</p>
+        <h2>Apa Itu Database?</h2>
+        <p>
+            Database adalah kumpulan informasi yang disimpan
+            secara teratur agar mudah dicari, dikelola,
+            dan digunakan kembali.
+        </p>
+    </div>
+
+    <div class="card-container">
+        <div class="card">
+            <div class="icon">📦</div>
+            <h3>Penyimpanan Data</h3>
+            <p>Database digunakan untuk menyimpan berbagai informasi dalam satu tempat.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔍</div>
+            <h3>Mencari Data</h3>
+            <p>Data dapat ditemukan dengan cepat tanpa harus mencari satu per satu.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚙️</div>
+            <h3>Mengelola Data</h3>
+            <p>Data bisa ditambah, diubah, dan dihapus sesuai kebutuhan.</p>
+        </div>
+    </div>
+</section>
+
+<section class="struktur" id="struktur">
+    <div class="heading">
+        <p class="subtitle">MEMAHAMI STRUKTUR</p>
+        <h2>Bagian Dalam Database</h2>
+        <p>Database relasional menggunakan tabel untuk menyusun informasi.</p>
+    </div>
+
+    <div class="table-box">
+        <h3>📋 Tabel Data Siswa</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nama</th>
+                    <th>Kelas</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>001</td>
+                    <td>Daffa</td>
+                    <td>XI PPLG 1</td>
+                </tr>
+                <tr>
+                    <td>002</td>
+                    <td>Denniz</td>
+                    <td>XI PPLG 1</td>
+                </tr>
+                <tr>
+                    <td>003</td>
+                    <td>Ilham</td>
+                    <td>XI PPLG 1</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="table-info">
+            <p><b>Kolom:</b> Menunjukkan jenis informasi.</p>
+            <p><b>Baris:</b> Berisi satu kumpulan data.</p>
+            <p><b>Primary Key:</b> ID unik setiap data.</p>
+        </div>
+    </div>
+</section>
+
+<section class="sql" id="sql">
+    <div class="heading">
+        <p class="subtitle">BAHASA DATABASE</p>
+        <h2>Mengenal SQL</h2>
+        <p>SQL digunakan untuk berkomunikasi dan mengelola database.</p>
+    </div>
+
+    <div class="code-box">
+        <div class="code-header">
+            <span>Contoh perintah SQL</span>
+            <button id="copyBtn">Salin Kode</button>
+        </div>
+
+        <pre id="sqlCode">SELECT * FROM siswa;
+WHERE kelas = 'XI PPLG 1';</pre>
+
+        <p>Perintah di atas digunakan untuk mengambil data siswa berdasarkan kelas.</p>
+    </div>
+
+    <div class="crud">
+        <div><b>CREATE</b><p>Menambahkan data</p></div>
+        <div><b>READ</b><p>Melihat data</p></div>
+        <div><b>UPDATE</b><p>Mengubah data</p></div>
+        <div><b>DELETE</b><p>Menghapus data</p></div>
+    </div>
+</section>
+
+<section class="kuis" id="kuis">
+    <div class="quiz-box">
+        <p class="subtitle">UJI PEMAHAMANMU</p>
+        <h2>Kuis Database</h2>
+        <p>Apa fungsi utama dari database?</p>
+
+        <div class="answers">
+            <button class="answer" data-correct="false">
+                A. Mengedit gambar
+            </button>
+
+            <button class="answer" data-correct="true">
+                B. Menyimpan dan mengelola data
+            </button>
+
+            <button class="answer" data-correct="false">
+                C. Memutar musik
+            </button>
+        </div>
+
+        <p id="result"></p>
+    </div>
+</section>
+
+<footer>
+    <h2>DB<span>Learn.</span></h2>
+    <p>Belajar Database Menjadi Lebih Mudah.</p>
+    <p>© 2026 DBLearn. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
